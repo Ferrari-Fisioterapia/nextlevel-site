@@ -142,6 +142,44 @@ TEMAS = {"hyrox": "Hyrox", "crossfit": "CrossFit", "athx": "ATHX", "corrida": "C
          "prevencao": "Prevenção de lesão", "habitos": "Hábitos", "radar": "Radar"}
 
 ARTIGOS = {
+    "sled-pull-hyrox": {
+        "data": "2026-11-30",
+        "titulo": "Sled Pull no Hyrox: como puxar a corda sem queimar os braços",
+        "temas": ["hyrox", "prevencao"],
+        "desc": "Sled Pull no Hyrox: a regra da área de puxada, como usar pernas e quadril na corda nos 4 trechos de 12,5 m da terceira estação e como treinar sem trenó.",
+        "foto": "costas-sled", "pos": "50% 40%", "tag": "Hyrox",
+        "corpo": [
+            ("p", "O Sled Pull é a terceira estação do Hyrox, logo depois do Sled Push. Pelo <a href=\"https://hyrox.com/the-fitness-race/\" rel=\"noopener\" target=\"_blank\">formato oficial</a>, são 50 metros puxando o trenó com uma corda, em quatro trechos de 12,5 m. O peso muda por categoria, então confira o da sua no <a href=\"https://maintain.hyrox.com/rulebooks/HYROX_RulebookSingles_EN.pdf\" rel=\"noopener\" target=\"_blank\">regulamento</a>. Como a perna já vem cansada do Sled Push, é aqui que muita gente tenta resolver tudo no braço e se arrepende."),
+            ("h2", "O que a regra pede"),
+            ("ul", [
+                "Você usa a raia que te deram e começa com você e o trenó atrás da linha branca.",
+                "Enquanto puxa, você fica dentro da sua área de puxada, sem pisar nas linhas da frente e de trás.",
+                "Puxe sempre em pé: sentado ou ajoelhado não vale.",
+                "O trenó precisa passar inteiro da marca de 12,5 m antes de você virar.",
+                "A primeira falha dá advertência; a partir da segunda, cada uma soma 15 segundos.",
+                "Na prova, só vale o magnésio (giz) que o evento oferece."]),
+            ("h2", "As pernas puxam, os braços só seguram"),
+            ("ul", [
+                "Fique de lado ou de frente para o trenó com os joelhos levemente dobrados e as costas firmes.",
+                "Puxe a corda levando o quadril para trás e usando o peso do corpo, como numa remada inclinada.",
+                "Mãos uma depois da outra, em puxadas longas, sem dar trancos curtos.",
+                "Deixe a corda que já passou cair atrás de você, sem invadir a raia do lado."]),
+            ("h2", "Ritmo: o trenó não pode parar"),
+            ("p", "O conselho que eu te dou é manter o trenó andando. Cada parada obriga você a vencer o atrito de novo, e isso cansa muito mais o antebraço e as costas. Puxadas longas e num ritmo que você aguenta até o quarto trecho valem mais do que uma arrancada forte no primeiro."),
+            ("h2", "Como treinar"),
+            ("p", "Se o seu box tem trenó e corda, treine trechos curtos e junte com corrida antes e depois. Sem trenó, remada com halter ou kettlebell, puxada, levantamento terra leve e exercícios de pegada preparam o que essa estação pede. Treine também a virada no fim de cada trecho, que é onde se perde tempo sem perceber."),
+            ("h2", "Erros comuns"),
+            ("ul", [
+                "Puxar só com os braços e queimar o antebraço antes da metade.",
+                "Arredondar as costas para puxar.",
+                "Sair da área de puxada sem perceber e tomar advertência.",
+                "Deixar a corda embolar nos pés."]),
+            ("h2", "Quando a dor pede atenção"),
+            ("p", "Cansaço nas costas, nos braços e nas pernas é esperado. Já dor na lombar que continua no dia seguinte, dor no cotovelo ao segurar objetos ou dor no ombro ao levantar o braço merecem avaliação. Eu sou fisioterapeuta ortopédico e esportivo e atendo em Campinas (SP). Veja mais sobre <a href=\"https://www.edferrarijr.com/fisioterapia-hyrox-campinas/?utm_source=nextlevel&utm_medium=blog\" rel=\"noopener\" target=\"_blank\">fisioterapia para quem faz Hyrox</a>."),
+            ("p", "Quer entender a prova inteira? Leia <a href=\"/blog/como-comecar-no-hyrox/\">Como começar no Hyrox</a> e veja a <a href=\"/hyrox/\">página de Hyrox da comunidade</a>."),
+        ],
+        "relacionados": ["hyrox", "corrida"],
+    },
     "sled-push-hyrox": {
         "data": "2026-11-23",
         "titulo": "Sled Push no Hyrox: posição, passada e ritmo nos 50 m",
