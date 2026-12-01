@@ -621,4 +621,24 @@ ARTIGOS = {
         ],
         "relacionados": ["athx", "crossfit"],
     },
+    "athx-the-twenty-2027": {
+        "data": "2026-12-01",
+        "titulo": "ATHX The Twenty: a série de elite por convite de 2027 e o que a comunidade pode aproveitar",
+        "temas": ["athx", "radar"],
+        "desc": "O ATHX anunciou The Twenty, série de elite por convite para 2027. Veja o que o site oficial informa e como a comunidade pode acompanhar.",
+        "foto": "overhead", "pos": "50% 40%", "tag": "Radar",
+        "corpo": [
+            ("p", "O ATHX anunciou The Twenty. Segundo o <a href=\"https://athxgames.com/posts/blogthe-twenty-athx-elite-2027\" rel=\"noopener\" target=\"_blank\">site oficial</a>, é uma série de elite por convite para 2027."),
+            ("h2", "O que já foi informado"),
+            ("ul", [
+                "A série terá quatro eventos e uma final em Londres.",
+                "Os 20 melhores homens e as 20 melhores mulheres da categoria PRO Individual na final de 2026, em Lisboa, recebem os primeiros convites.",
+                "Datas, nomes e resultados dependem de divulgação oficial e ainda não foram confirmados aqui."]),
+            ("h2", "O que a comunidade pode fazer"),
+            ("p", "Quem treina em grupo não precisa de convite para aproveitar o formato: dá para escolher uma etapa do calendário regular do ATHX como alvo de 2027, montar a dupla e repetir os treinos de referência a cada bloco. Quem está começando pode olhar a divisão LITE."),
+            ("p", "Veja a <a href=\"/athx/\">página de ATHX da comunidade</a> e a de <a href=\"/crossfit/\">CrossFit</a>, e leia <a href=\"/blog/athx-world-finals-lisboa-2026/\">ATHX World Finals em Lisboa</a>. Confira datas nos sites oficiais."),
+            ("p", "Este texto é um resumo independente do que consta nas páginas oficiais do ATHX e não tem vínculo com a organização."),
+        ],
+        "relacionados": ["athx", "crossfit"],
+    },
 }
