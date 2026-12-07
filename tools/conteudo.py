@@ -142,6 +142,43 @@ TEMAS = {"hyrox": "Hyrox", "crossfit": "CrossFit", "athx": "ATHX", "corrida": "C
          "prevencao": "Prevenção de lesão", "habitos": "Hábitos", "radar": "Radar"}
 
 ARTIGOS = {
+    "remo-hyrox": {
+        "data": "2026-12-07",
+        "titulo": "Remo no Hyrox: como fazer os 1.000 m sem destruir as pernas",
+        "temas": ["hyrox", "prevencao"],
+        "desc": "Remo no Hyrox: a ordem do movimento, o ajuste da resistência, que ritmo usar nos 1.000 m da quinta estação e como chegar inteiro no Farmers Carry.",
+        "foto": "costas-sled", "pos": "50% 40%", "tag": "Hyrox",
+        "corpo": [
+            ("p", "O remo é a quinta estação do Hyrox, logo depois do burpee broad jump. Pelo <a href=\"https://hyrox.com/the-fitness-race/\" rel=\"noopener\" target=\"_blank\">formato oficial</a>, são 1.000 metros no remoergômetro. Muita gente chega aqui com a respiração no limite e as pernas cheias dos saltos, e é justamente por isso que vale ter um plano para essa estação."),
+            ("h2", "O que a regra diz"),
+            ("ul", [
+                "São 1.000 m no aparelho, em todas as categorias.",
+                "Pelo <a href=\"https://maintain.hyrox.com/rulebooks/HYROX_RulebookSingles_EN.pdf\" rel=\"noopener\" target=\"_blank\">regulamento</a>, a resistência (o damper) já vem ajustada em 6, e você pode mudar quantas vezes quiser.",
+                "Ajuste o apoio dos pés antes de começar, para não perder tempo no meio da estação."]),
+            ("h2", "A ordem do movimento: pernas, tronco, braços"),
+            ("ul", [
+                "Comece com as canelas quase na vertical e os braços esticados.",
+                "Empurre primeiro com as pernas, como num salto.",
+                "Quando as pernas estiverem quase esticadas, incline o tronco um pouco para trás.",
+                "Só então puxe a manopla até a parte de baixo do peito.",
+                "Na volta, faça o caminho inverso: braços, tronco e, por último, dobre os joelhos."]),
+            ("p", "Um sinal simples: se o braço queima antes das pernas, você provavelmente está puxando com o braço cedo demais."),
+            ("h2", "Ritmo: respire e não corra no remo"),
+            ("p", "O conselho que eu te dou é usar o remo para estabilizar a respiração depois dos saltos. Remadas longas e firmes, com uma volta mais lenta do que a puxada, rendem mais do que muitas remadas curtas e rápidas. Ainda faltam o Farmers Carry, o sandbag, o wall ball e três quilômetros de corrida."),
+            ("h2", "Como treinar"),
+            ("p", "Treine o remo depois de algo que cansa as pernas, como uma sequência de saltos ou de corrida, porque é assim que ele aparece na prova. Use esses treinos para descobrir um ritmo que você mantém até o fim. Agachamento, terra leve e remada com halter ajudam a sustentar a técnica."),
+            ("h2", "Erros comuns"),
+            ("ul", [
+                "Puxar com os braços antes de empurrar com as pernas.",
+                "Voltar rápido demais e não descansar na volta.",
+                "Aumentar a resistência achando que fica mais fácil.",
+                "Arredondar as costas no fim da puxada."]),
+            ("h2", "Quando a dor pede atenção"),
+            ("p", "Cansaço nas pernas, nas costas e nos braços é esperado. Já dor na lombar que continua no dia seguinte, dor no joelho ao dobrar a perna ou dor que piora a cada treino merece avaliação. Eu sou fisioterapeuta ortopédico e esportivo e atendo em Campinas (SP). Veja mais sobre <a href=\"https://www.edferrarijr.com/fisioterapia-hyrox-campinas/?utm_source=nextlevel&utm_medium=blog\" rel=\"noopener\" target=\"_blank\">fisioterapia para quem faz Hyrox</a>."),
+            ("p", "Quer entender a prova inteira? Leia <a href=\"/blog/como-comecar-no-hyrox/\">Como começar no Hyrox</a> e veja a <a href=\"/hyrox/\">página de Hyrox da comunidade</a>."),
+        ],
+        "relacionados": ["hyrox", "corrida"],
+    },
     "sled-pull-hyrox": {
         "data": "2026-11-30",
         "titulo": "Sled Pull no Hyrox: como puxar a corda sem queimar os braços",
