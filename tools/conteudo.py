@@ -142,6 +142,44 @@ TEMAS = {"hyrox": "Hyrox", "crossfit": "CrossFit", "athx": "ATHX", "corrida": "C
          "prevencao": "Prevenção de lesão", "habitos": "Hábitos", "radar": "Radar"}
 
 ARTIGOS = {
+    "farmers-carry-hyrox": {
+        "data": "2026-12-14",
+        "titulo": "Farmers Carry no Hyrox: como segurar os 200 m sem largar",
+        "temas": ["hyrox", "prevencao"],
+        "desc": "Farmers Carry no Hyrox: peso de cada categoria, o que a regra permite, como pegar o kettlebell, quando parar e como treinar a pegada para a sexta estação.",
+        "foto": "foto-dupla", "pos": "50% 40%", "tag": "Hyrox",
+        "corpo": [
+            ("p", "O Farmers Carry é a sexta estação do Hyrox, logo depois do remo. Pelo <a href=\"https://hyrox.com/the-fitness-race/\" rel=\"noopener\" target=\"_blank\">formato oficial</a>, são 200 metros carregando um kettlebell em cada mão. Parece a estação mais simples da prova, mas é aqui que muita gente descobre que a pegada acabou no remo e no sled pull."),
+            ("h2", "O que a regra diz"),
+            ("ul", [
+                "São 200 m em todas as categorias. Dependendo do local, isso vira mais de uma volta.",
+                "Pelo <a href=\"https://maintain.hyrox.com/rulebooks/HYROX_RulebookSingles_EN.pdf\" rel=\"noopener\" target=\"_blank\">regulamento de individual</a>, o peso é 2 x 16 kg no feminino Open, 2 x 24 kg no feminino Pro e no masculino Open, e 2 x 32 kg no masculino Pro.",
+                "Escolher o peso certo é responsabilidade sua. Quem faz com o peso errado precisa repetir a estação inteira.",
+                "Você carrega os dois kettlebells o tempo todo enquanto anda, com os braços esticados ao lado do corpo.",
+                "Pode apoiar no chão para descansar, desde que os kettlebells não avancem quando você solta.",
+                "No fim, devolva os kettlebells na área certa, com a alça para cima, para não tomar penalidade."]),
+            ("h2", "Como pegar e como andar"),
+            ("ul", [
+                "Pegue a alça bem no meio, com a mão fechada por inteiro, não só com os dedos.",
+                "Ombros para baixo e para trás, peito aberto, olhar para a frente.",
+                "Passos curtos e rápidos. Passada longa faz o kettlebell balançar e bater na perna.",
+                "Respire de forma ritmada. Prender a respiração por muito tempo cansa mais rápido."]),
+            ("h2", "Parar de propósito vale mais do que largar"),
+            ("p", "O conselho que eu te dou é decidir antes da prova onde você vai parar, se precisar. Uma pausa curta e planejada, por exemplo na metade, é mais rápida do que deixar a mão abrir sozinha e ter que esperar a pegada voltar. Se a sua pegada aguenta os 200 m inteiros no treino, vá direto."),
+            ("h2", "Como treinar"),
+            ("p", "Treine o Farmers Carry depois do remo ou de puxadas, porque é assim que ele aparece na prova. Caminhada com kettlebell ou halter, isometria pendurado na barra e terra com pegada dupla ajudam a pegada a durar. Depois, emende uma corrida curta, como na prova, para sentir a transição."),
+            ("h2", "Erros comuns"),
+            ("ul", [
+                "Pegar o peso errado na pressa.",
+                "Dobrar os cotovelos ou encolher os ombros até a orelha.",
+                "Largar o kettlebell e deixar ele rolar para a frente.",
+                "Sair correndo e ter que parar várias vezes no fim."]),
+            ("h2", "Quando a dor pede atenção"),
+            ("p", "Antebraço queimando e mão cansada são esperados. Já dor no punho, no cotovelo ou no ombro que continua no dia seguinte, formigamento nos dedos ou dor que piora a cada treino merece avaliação. Eu sou fisioterapeuta ortopédico e esportivo e atendo em Campinas (SP). Veja mais sobre <a href=\"https://www.edferrarijr.com/fisioterapia-hyrox-campinas/?utm_source=nextlevel&utm_medium=blog\" rel=\"noopener\" target=\"_blank\">fisioterapia para quem faz Hyrox</a>."),
+            ("p", "A próxima estação é o <a href=\"/blog/sandbag-lunges-hyrox/\">Sandbag Lunges</a>. Para ver a prova inteira, leia <a href=\"/blog/como-comecar-no-hyrox/\">Como começar no Hyrox</a> e a <a href=\"/hyrox/\">página de Hyrox da comunidade</a>."),
+        ],
+        "relacionados": ["hyrox", "crossfit"],
+    },
     "sled-pull-hyrox": {
         "data": "2026-11-30",
         "titulo": "Sled Pull no Hyrox: como puxar a corda sem queimar os braços",
