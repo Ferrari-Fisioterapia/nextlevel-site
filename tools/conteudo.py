@@ -142,6 +142,41 @@ TEMAS = {"hyrox": "Hyrox", "crossfit": "CrossFit", "athx": "ATHX", "corrida": "C
          "prevencao": "Prevenção de lesão", "habitos": "Hábitos", "radar": "Radar"}
 
 ARTIGOS = {
+    "corrida-no-hyrox": {
+        "data": "2026-12-21",
+        "titulo": "Corrida no Hyrox: como dosar os 8 km entre as estações",
+        "temas": ["hyrox", "corrida"],
+        "desc": "Corrida no Hyrox: o que a regra diz sobre os 8 x 1 km e a Roxzone, que ritmo usar entre as estações e como treinar a corrida com as pernas cansadas.",
+        "foto": "corrida-azul", "pos": "50% 50%", "tag": "Hyrox",
+        "corpo": [
+            ("p", "Muita gente treina as oito estações e esquece que metade do Hyrox é correr. Pelo <a href=\"https://hyrox.com/the-fitness-race/\" rel=\"noopener\" target=\"_blank\">formato oficial</a>, são 8 km de corrida, divididos em 8 trechos de 1 km, cada um seguido de uma estação. E cada quilômetro começa com as pernas e a respiração cobrando o que veio antes."),
+            ("h2", "O que a regra diz"),
+            ("ul", [
+                "Pelo <a href=\"https://maintain.hyrox.com/rulebooks/HYROX_RulebookSingles_EN.pdf\" rel=\"noopener\" target=\"_blank\">regulamento</a>, a distância é a mesma em todas as categorias: 1 km entre cada estação, 8 km no total.",
+                "Pular um trecho de corrida ou uma estação inteira leva à desclassificação.",
+                "A Roxzone é a área de transição entre a corrida e as estações. Entrar pelo arco de saída ou sair pelo arco de entrada dá 2 minutos de penalidade.",
+                "Conte as voltas. Dependendo do local, 1 km vira mais de uma volta no circuito."]),
+            ("h2", "O erro mais comum: o primeiro quilômetro"),
+            ("p", "A largada empolga e a pista está livre, então muita gente faz o primeiro quilômetro bem mais rápido do que consegue repetir. O preço aparece no sled push e no sled pull. O conselho que eu te dou é sair num ritmo que você manteria nos oito trechos e deixar para acelerar no fim."),
+            ("h2", "Use a corrida para se recuperar, mas sem parar"),
+            ("ul", [
+                "Nos primeiros 100 a 200 m depois de uma estação, solte o passo e deixe a respiração baixar.",
+                "Passos curtos e rápidos ajudam depois do sled e do afundo, quando a perna está pesada.",
+                "Na Roxzone, entre e saia já sabendo para onde vai a próxima estação. Tempo parado ali também conta."]),
+            ("h2", "Como treinar"),
+            ("p", "Treine a corrida cansado, porque é assim que ela aparece na prova. Alterne 1 km de corrida com uma estação, por exemplo remo, sled ou wall ball, e repita. Use esses treinos para achar um ritmo que você mantém do primeiro ao último quilômetro. Um treino de corrida mais longo e leve na semana ajuda a base."),
+            ("h2", "Erros comuns"),
+            ("ul", [
+                "Largar rápido demais.",
+                "Andar na Roxzone procurando a estação.",
+                "Treinar só as estações e correr pouco.",
+                "Errar a contagem de voltas."]),
+            ("h2", "Quando a dor pede atenção"),
+            ("p", "Perna pesada e cansaço são esperados. Já dor na canela, no tendão de Aquiles, no joelho ou uma fisgada atrás da coxa que continua no dia seguinte merece avaliação. Eu sou fisioterapeuta ortopédico e esportivo e atendo em Campinas (SP). Veja mais sobre <a href=\"https://www.edferrarijr.com/fisioterapia-para-corredores-campinas/?utm_source=nextlevel&utm_medium=blog\" rel=\"noopener\" target=\"_blank\">fisioterapia para corredores</a>."),
+            ("p", "Para ver a prova inteira, leia <a href=\"/blog/como-comecar-no-hyrox/\">Como começar no Hyrox</a>, veja as páginas de <a href=\"/hyrox/\">Hyrox</a> e de <a href=\"/corrida/\">corrida</a> da comunidade."),
+        ],
+        "relacionados": ["hyrox", "corrida"],
+    },
     "sled-pull-hyrox": {
         "data": "2026-11-30",
         "titulo": "Sled Pull no Hyrox: como puxar a corda sem queimar os braços",
