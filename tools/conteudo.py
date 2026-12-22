@@ -641,4 +641,24 @@ ARTIGOS = {
         ],
         "relacionados": ["athx", "crossfit"],
     },
+    "athx-lite-solo-2027": {
+        "data": "2026-12-21",
+        "titulo": "ATHX LITE solo em 2027: a divisão de entrada agora aceita quem treina sozinho",
+        "temas": ["athx", "radar"],
+        "desc": "O ATHX passa a aceitar inscrição individual na divisão LITE em 2027. Veja o que o site oficial informa e como a comunidade pode se organizar.",
+        "foto": "costas-sled", "pos": "50% 40%", "tag": "Radar",
+        "corpo": [
+            ("p", "O ATHX abriu a divisão de entrada para quem não tem dupla. Segundo o <a href=\"https://athxgames.com/posts/bloglite-solo-2027\" rel=\"noopener\" target=\"_blank\">site oficial</a>, a LITE aceita inscrição individual em 2027."),
+            ("h2", "O que já foi informado"),
+            ("ul", [
+                "Até 2026, a LITE era só para duplas; em 2027, aceita atletas individuais, como as divisões ATHX e PRO.",
+                "Segundo os <a href=\"https://athxgames.com/movement-standards/2027\" rel=\"noopener\" target=\"_blank\">padrões de movimento de 2027</a>, a corrida da LITE tem 2,4 km, contra 3 km nas divisões ATHX e PRO.",
+                "Uma página antiga de um evento ainda cita a LITE só para duplas; confira a regra da etapa escolhida."]),
+            ("h2", "O que a comunidade pode fazer"),
+            ("p", "Quem não tinha dupla fixa pode escolher uma etapa do calendário de 2027 como alvo e montar um ciclo de treino em grupo, com os mesmos treinos de referência a cada bloco. Quem prefere correr em dupla continua podendo se inscrever assim."),
+            ("p", "Veja a <a href=\"/athx/\">página de ATHX da comunidade</a> e a de <a href=\"/crossfit/\">CrossFit</a>, e leia <a href=\"/blog/athx-2027-calendario/\">o calendário do ATHX em 2027</a>. Confira datas e regras nos sites oficiais."),
+            ("p", "Este texto é um resumo independente do que consta nas páginas oficiais do ATHX e não tem vínculo com a organização."),
+        ],
+        "relacionados": ["athx", "crossfit"],
+    },
 }
