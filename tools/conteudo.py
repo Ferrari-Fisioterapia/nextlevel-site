@@ -661,4 +661,25 @@ ARTIGOS = {
         ],
         "relacionados": ["athx", "crossfit"],
     },
+    "athx-cidade-do-mexico-2027": {
+        "data": "2026-12-26",
+        "titulo": "ATHX Cidade do México 2027: a primeira etapa na América Latina já esgotou o sábado",
+        "temas": ["athx", "radar"],
+        "desc": "O ATHX terá sua primeira etapa no México em maio de 2027. Veja o que o site oficial informa e como a comunidade pode se organizar.",
+        "foto": "barra-mulher", "pos": "50% 40%", "tag": "Radar",
+        "corpo": [
+            ("p", "O ATHX chega à América Latina. Segundo o <a href=\"https://athxgames.com/events\" rel=\"noopener\" target=\"_blank\">calendário oficial</a>, a etapa da Cidade do México acontece em 15 e 16 de maio de 2027, no Centro Banamex."),
+            ("h2", "O que já foi informado"),
+            ("ul", [
+                "O ATHX descreve a etapa como a primeira da organização no México.",
+                "As inscrições abriram em 19 de novembro de 2026 e metade das vagas foi vendida no primeiro dia.",
+                "O sábado esgotou, e por isso o ATHX acrescentou o domingo, 16 de maio.",
+                "A etapa é uma das quatro de 2027 ligadas à série elite por convite, a ATHX Elite."]),
+            ("h2", "O que a comunidade pode fazer"),
+            ("p", "Quem quer estrear em uma etapa fora do Brasil pode decidir cedo, formar a dupla ou o grupo de viagem e montar um ciclo de treino com os mesmos treinos de referência a cada bloco. Quem prefere uma etapa mais perto de casa pode acompanhar o calendário de 2027."),
+            ("p", "Veja a <a href=\"/athx/\">página de ATHX da comunidade</a> e a de <a href=\"/crossfit/\">CrossFit</a>, e leia <a href=\"/blog/athx-lite-solo-2027/\">ATHX LITE solo em 2027</a>. Confira datas e regras nos sites oficiais."),
+            ("p", "Este texto é um resumo independente do que consta nas páginas oficiais do ATHX e não tem vínculo com a organização."),
+        ],
+        "relacionados": ["athx", "crossfit"],
+    },
 }
