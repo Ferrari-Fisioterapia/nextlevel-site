@@ -142,6 +142,36 @@ TEMAS = {"hyrox": "Hyrox", "crossfit": "CrossFit", "athx": "ATHX", "corrida": "C
          "prevencao": "Prevenção de lesão", "habitos": "Hábitos", "radar": "Radar"}
 
 ARTIGOS = {
+    "como-treinar-para-athx": {
+        "data": "2026-12-28",
+        "titulo": "Como treinar para o ATHX: força, endurance e metcon",
+        "temas": ["athx", "crossfit"],
+        "desc": "Como treinar para o ATHX: o que cada zona testa (força, endurance e metcon), como dividir a semana e os erros de quem vem do CrossFit ou do Hyrox.",
+        "foto": "crossfit-barra", "pos": "50% 40%", "tag": "ATHX",
+        "corpo": [
+            ("p", "O ATHX junta numa prova só coisas que costumam ficar separadas no treino. Pelo <a href=\"https://athxgames.com/new-to-athx-games\" rel=\"noopener\" target=\"_blank\">site oficial</a>, a prova tem três zonas principais, cada uma testando uma qualidade diferente: força, endurance e metcon. Quem treina só uma delas sente a diferença no dia."),
+            ("h2", "O que cada zona pede"),
+            ("ul", [
+                "<strong>Força:</strong> levantamentos pesados com poucas repetições. Técnica e confiança na carga contam tanto quanto a força.",
+                "<strong>Endurance:</strong> trabalho longo de corrida e remo, em que dosar o ritmo vale mais do que sair forte.",
+                "<strong>Metcon:</strong> um treino intenso que mistura força e condicionamento, no fim da prova, quando você já está cansado.",
+                "Os movimentos, as cargas e os tempos mudam a cada temporada. Confira sempre o padrão oficial da sua edição antes de treinar em cima dele."]),
+            ("h2", "Como dividir a semana"),
+            ("p", "O conselho que eu te dou é treinar as três qualidades toda semana, sem tentar ser máximo em todas no mesmo dia. Um jeito simples: dois dias com foco em força, dois com corrida e remo em ritmo constante e um ou dois com metcon. Deixe pelo menos um dia leve entre os treinos mais pesados."),
+            ("h2", "Treine a ordem da prova"),
+            ("p", "Na prova, o metcon vem depois da força e da endurance. De vez em quando, faça um treino que repita essa ordem, com menos volume, para saber como o seu corpo responde ao levantar pesado e depois correr e remar cansado."),
+            ("h2", "Erros de quem vem do CrossFit ou do Hyrox"),
+            ("ul", [
+                "Quem vem do CrossFit costuma sair rápido demais na corrida e no remo.",
+                "Quem vem do Hyrox costuma chegar sem prática de carga máxima com técnica.",
+                "Testar carga máxima toda semana, sem dar tempo para o corpo assimilar.",
+                "Deixar o descanso e o sono para depois."]),
+            ("h2", "Quando a dor pede atenção"),
+            ("p", "Cansaço e dor muscular nos dias seguintes são esperados. Já dor na lombar, no ombro ou no joelho que continua por mais de uma semana ou piora a cada treino merece avaliação. Eu sou fisioterapeuta ortopédico e esportivo e atendo em Campinas (SP). Veja mais sobre <a href=\"https://www.edferrarijr.com/fisioterapia-crossfit-campinas/?utm_source=nextlevel&utm_medium=blog\" rel=\"noopener\" target=\"_blank\">fisioterapia para quem faz CrossFit</a>."),
+            ("p", "Veja também a <a href=\"/athx/\">página de ATHX da comunidade</a> e o artigo <a href=\"/blog/como-aquecer-antes-do-treino/\">Como aquecer antes do treino</a>."),
+        ],
+        "relacionados": ["athx", "crossfit"],
+    },
     "sled-pull-hyrox": {
         "data": "2026-11-30",
         "titulo": "Sled Pull no Hyrox: como puxar a corda sem queimar os braços",
